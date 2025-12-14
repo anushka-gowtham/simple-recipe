@@ -1,0 +1,131 @@
+/*------------------------*/
+
+
+
+/* BODY & HEADINGS */
+body{
+    background-color: #FFE8D6;
+    font-family: monospace;
+    font-size: 1.5em;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 2rem;
+    margin: 0; /* prevent default body margin overflow */
+}
+
+h1{
+    text-align: center;
+    font-family: monospace;
+}
+
+/*------------------------*/
+/* BUTTONS */
+button{
+    padding: 10px 20px;
+    font-size: 1em;
+    border-radius: 15px;
+    background-color: #DDBEA9;
+    color: rgb(0, 0, 0);
+    margin-bottom: 20px; /*space below the buttons*/
+}
+
+button:hover{
+    background-color: #CB997E;
+}
+
+/*------------------------*/
+/* BOXES */
+.cookiebox{
+    background-color: white;
+    border-radius: 12px;
+    width: 90%;           /*responsive width*/
+    max-width: 300px;     /*optional max*/
+    margin: 0 auto;       /*center box*/
+    align-items: center;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    transition: transform 0.2s ease;
+    padding: 1rem;
+}
+
+.cookiebox:hover{
+    transform: scale(1.05);
+}
+
+
+
+
+/*------------------------*/
+/* IMAGES */
+img{
+    width: 80%;           /* responsive width */
+    max-width: 200px;
+    height: auto;         /* maintain aspect ratio */
+    border-radius: 20px;
+    transition: transform 0.2s ease;
+}
+
+img:hover{
+    transform: scale(1.1);
+}
+
+/*------------------------*/
+/* RECIPE LIST GRID */
+.recipe-list {
+  display: grid;                  
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* responsive columns */
+  gap: 1rem;                      
+  max-width: 900px;               
+  margin: 0 auto;                 
+}
+
+/*------------------------*/
+/* LINKS */
+.link{
+    color: brown;
+}
+
+.link:hover {
+  color: #040000;
+  transform: scale(1.05);
+}
+
+/*------------------------*/
+/* PANCAKE BOX */
+.Pancakebox{
+    background-color: white;
+    border-radius: 12px;
+    width: 90%;           /* responsive width */
+    max-width: 500px;
+    margin: 0 auto;       /* center box */
+    align-items: center;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    transition: transform 0.2s ease;
+}
+
+.Pancakebox:hover{
+    transform: scale(1.05);
+}
+
+
+
+
+/*------------------------*/
+/* BROWNIE BOX */
+.browniebox{
+    background-color: white;
+    border-radius: 12px;
+    width: 90%;           /* responsive width */
+    max-width: 500px;
+    margin: 0 auto;       /* center box */
+    align-items: center;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    transition: transform 0.2s ease;
+}
+
+.browniebox:hover{
+    transform: scale(1.05);
+}
+
